@@ -55,14 +55,15 @@
   ]
  },
  "theme": "your own phone number texts you at 3 AM with rules you must obey",
- "next_part": 5,
+ "next_part": 6,
  "recaps": [
   "Part 1: You woke up at 3:03 AM to a text message from your own phone number warning you never to look under the bed.",
   "Part 2: You looked under your bed and found your old discarded phone recording your sleeping face.",
   "Part 3: You locked your bedroom door, but your phone claimed the lock was already picked from the inside.",
-  "Part 4: You turned off all the lights in total darkness, then someone knocked on your front door and whispered your nickname."
+  "Part 4: You turned off all the lights in total darkness, then someone knocked on your front door and whispered your nickname.",
+  "Part 5: You opened the front door to find your exact face standing on the welcome mat holding a glowing phone."
  ],
- "choice": "Open front door",
+ "choice": "Accept the trade",
  "started": "2026-12-03",
- "clock_add": 2401
+ "clock_add": 2967
 }
