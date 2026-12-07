@@ -1,0 +1,160 @@
+name: Daily Series Part (3AM text-horror)
+
+on:
+  schedule:
+    # RUN KA FIXED WAQT: roz 09:17 UTC par video banti hai (render + upload mein ~1 ghanta).
+    # POST KA WAQT: upload ke saath YouTube "scheduled publish" lagta hai - main.py roz POST_SLOTS_UTC ke 3-6 slots mein se EK slot chunta hai
+    # aur us ghante ke andar minute + second random rakhta hai. Isliye run ka waqt aur post ka waqt alag hain.
+    - cron: "17 9 * * *"
+    # BACKUP: GitHub kabhi cron skip kar deta hai. Agar aaj ki video upload ho chuki hai to ye run khud skip ho jata hai.
+    - cron: "47 11 * * *"
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: "YouTube par upload karna hai? Band karo to sirf test hoga (video artifact mein milegi)"
+        type: boolean
+        default: true
+      publish_now:
+        description: "Manual run ko foran public karna hai? (band = schedule wale random slot par live hogi)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:                 # do runs ek saath na chalein (history.json push conflict se bachne ke liye)
+  group: shorts-bot
+  cancel-in-progress: false
+
+env:
+  MAX_VIDEO_SEC: "175"            # series part ~60-100 sec ka hota hai (Shorts 3 min tak chalte hain); quality gate ki hadd
+  DO_UPLOAD: ${{ (github.event_name == 'workflow_dispatch' && inputs.upload == false) && 'false' || 'true' }}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      skip: ${{ steps.chk.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: chk
+        name: Aaj ki video pehle se upload to nahi?
+        run: |
+          python3 - <<'PY'
+          import datetime, json, os
+          skip = False
+          if os.environ.get("GITHUB_EVENT_NAME") == "schedule":          # manual run kabhi skip nahi hota
+              today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+              try:
+                  hist = json.load(open("history.json", encoding="utf-8"))
+              except Exception:
+                  hist = []
+              skip = any(h.get("date") == today and h.get("video_id") for h in hist)
+          print("skip =", skip)
+          open(os.environ["GITHUB_OUTPUT"], "a").write(f"skip={'true' if skip else 'false'}\n")
+          PY
+
+  build-and-upload:
+    needs: check
+    if: needs.check.outputs.skip != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 80           # render (<=45 min) + upload
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check required secrets
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YT_REFRESH: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          [ -n "$GEMINI_API_KEY" ] || { echo "::error::GEMINI_API_KEY secret missing"; exit 1; }
+          if [ "$DO_UPLOAD" = "true" ]; then
+            [ -n "$YT_ID" ] && [ -n "$YT_SECRET" ] && [ -n "$YT_REFRESH" ] || { echo "::error::YouTube secret(s) missing"; exit 1; }
+          fi
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install system packages
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core
+
+      - name: Install dependencies
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+
+      - name: Cache Kokoro voice model (sirf awaaz)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-kokoro-82m-v1
+
+      - name: Generate today's PART (Gemini) - nayi story ya chalti story ka agla part
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python series_gen.py
+
+      - name: Show generated part (check karo)
+        run: |
+          python - <<'PY'
+          import json
+          d = json.load(open("script.json", encoding="utf-8"))
+          print("TITLE:", d.get("title"))
+          print("RECAP:", d["series"]["recap"], "| next choice:", d["series"]["choice_next"])
+          for i, s in enumerate(d["scenes"], 1):
+              print(i, s["kind"], s.get("bg", ""), s.get("hero", ""), "|", s["narration"])
+          PY
+
+      - name: Render video (45 min se kam)
+        timeout-minutes: 45
+        env:
+          MUSIC_MODE: synth
+          KOKORO_VOICE: am_michael       # narrator ki awaaz
+          EDGE_VOICE: en-US-GuyNeural    # Kokoro fail ho to backup awaaz
+          VOICE_SPEED: "1.12"        # energetic narrator (voice.py _energize bhi lagta hai)
+          HF_HUB_DISABLE_TELEMETRY: "1"
+        run: |
+          fc-cache -f
+          python render_series.py
+
+      - name: Upload to YouTube
+        if: env.DO_UPLOAD == 'true'
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          # schedule run (aur publish_now band wala manual run) -> neeche ke slots mein se ek random slot + random minute/second par live
+          SCHEDULE_PUBLISH: ${{ (github.event_name != 'workflow_dispatch' || inputs.publish_now == false) && 'true' || 'false' }}
+          # POST SLOTS (UTC ghante, 3 se 6 rakho): 16,18,20,22,0 = 12pm, 2pm, 4pm, 6pm, 8pm ET. Roz inmein se EK chuna jata hai, minute + second random.
+          POST_SLOTS_UTC: "16,18,20,22,0"
+        run: python main.py
+
+      - name: Keep video as artifact (manual runs only)
+        if: always() && github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: |
+            output.mp4
+            script.json
+            story_plan.md
+          retention-days: 2
+          if-no-files-found: ignore
+
+      - name: Save topic history
+        if: env.DO_UPLOAD == 'true'
+        run: |
+          python series_gen.py commit      # upload kamyab hua -> series.json mein agla part (fail par ye step chalta hi nahi)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add history.json series.json
+          git diff --cached --quiet || git commit -m "update topic history"
+          # --autostash: render ki banayi baaki badli hui files pull ke dauran side par rakh deta hai
+          git pull --rebase --autostash
+          git push
