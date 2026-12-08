@@ -1,69 +1,58 @@
 {
  "bible": {
-  "title": "The Self Text",
-  "premise": "Your phone buzzes at 3 AM with a message from your own number detailing precise rules for your survival in the dark room. As the instructions escalate, you realize the sender knows every breath you take and every hiding spot you consider.",
-  "hud_label": "FROM: YOU",
-  "clock_start": "3:03 AM",
-  "threat": "A parasitic digital twin entity that has completely copied your biometric profile and needs to trick you into opening the front door so it can trade places with your physical body.",
-  "ending": "You answered the door for yourself, leaving your empty room lit only by the glowing screen of your phone displaying the final incoming message: Thank you.",
+  "title": "The Attic Above You",
+  "premise": "You receive frantic text messages from your neighbor complaining that you keep waving at them from your attic window. The terrifying problem is that your single-story house does not have an attic.",
+  "hud_label": "UNKNOWN NUMBER",
+  "clock_start": "3:14 AM",
+  "threat": "A mimic entity living in the impossible space above your ceiling that is learning how to wear your face.",
+  "ending": "You realize the text messages were sent from your own phone number, which is currently resting on the floor upstairs.",
   "parts": [
    {
-    "beat": "You wake up to a text from your exact phone number telling you not to look under the bed.",
-    "cliff": "A second text arrives asking why you just blinked twice.",
-    "option_a": "Look under bed",
-    "option_b": "Throw phone away",
+    "beat": "Your phone lights up in the dark with a text from an unknown number demanding you stop waving from the window.",
+    "cliff": "A second text arrives with a photo of your dark attic window showing a pale face looking down.",
+    "option_a": "Reply asking who this is",
+    "option_b": "Block the weird number immediately",
     "canon": "A"
    },
    {
-    "beat": "You check under the bed and find your old discarded phone recording your sleeping face.",
-    "cliff": "The screen on the wall starts typing a new rule about locking your bedroom door.",
-    "option_a": "Lock the door",
-    "option_b": "Hide in closet",
+    "beat": "You reply to the stranger, but they instantly text back describing the exact pajamas you are wearing right now.",
+    "cliff": "A heavy thud echoes directly above your bedroom ceiling, followed by the sound of bare footsteps.",
+    "option_a": "Turn on the bedroom light",
+    "option_b": "Hide underneath the heavy blankets",
+    "canon": "B"
+   },
+   {
+    "beat": "Hiding under the covers, you watch your phone screen receive a video feed of your own sleeping form from above.",
+    "cliff": "The text message thread updates with a new rule: look up at the ceiling or die.",
+    "option_a": "Stare up at the ceiling",
+    "option_b": "Run blindly for the front door",
     "canon": "A"
    },
    {
-    "beat": "You lock the door, but the incoming texts claim the lock is already picked from the inside.",
-    "cliff": "The doorknob begins to turn slowly while your phone demands you turn off all lights.",
-    "option_a": "Turn off lights",
-    "option_b": "Break the window",
-    "canon": "A"
-   },
-   {
-    "beat": "In total darkness, your phone lights up with a single urgent instruction to open the front door immediately.",
-    "cliff": "Someone knocks on your front door and whispers your childhood nickname through the wood.",
-    "option_a": "Open front door",
-    "option_b": "Stay completely silent",
-    "canon": "A"
-   },
-   {
-    "beat": "You turn the handle and see your exact face standing on the welcome mat holding a glowing phone.",
-    "cliff": "The screen flashes bright white as the entity steps across the threshold into your light.",
-    "option_a": "Accept the trade",
-    "option_b": "Run past it",
+    "beat": "You look up and see a pale hand pressing down through the plaster, waving gently at you with your own fingers.",
+    "cliff": "The screen turns black and displays your exact final words before the entity took your place.",
+    "option_a": "Accept your new reflection",
+    "option_b": "Fight to pull yourself back",
     "canon": "A"
    }
   ],
-  "hero_detail": "blue pajama pants with a small tear on the right knee",
+  "hero_detail": "blue pajama top with three missing buttons",
   "tags": [
-   "phonethrill",
-   "midnight",
-   "doppelganger",
-   "survival",
+   "horror",
+   "thriller",
    "texting",
-   "darkroom",
-   "suspense"
+   "mimic",
+   "suspense",
+   "paranormal",
+   "nightmare"
   ]
  },
- "theme": "your own phone number texts you at 3 AM with rules you must obey",
- "next_part": 6,
+ "theme": "a neighbour texts 'stop waving at me from the attic' - you have no attic",
+ "next_part": 2,
  "recaps": [
-  "Part 1: You woke up at 3:03 AM to a text message from your own phone number warning you never to look under the bed.",
-  "Part 2: You looked under your bed and found your old discarded phone recording your sleeping face.",
-  "Part 3: You locked your bedroom door, but your phone claimed the lock was already picked from the inside.",
-  "Part 4: You turned off all the lights in total darkness, then someone knocked on your front door and whispered your nickname.",
-  "Part 5: You opened the front door to find your exact face standing on the welcome mat holding a glowing phone."
+  "Part 1: You wake up at 3:14 AM to a threatening text message about waving from your nonexistent attic window."
  ],
- "choice": "Accept the trade",
- "started": "2026-12-03",
- "clock_add": 2967
+ "choice": "Reply asking who this is",
+ "started": "2026-12-08",
+ "clock_add": 599
 }
