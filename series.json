@@ -48,11 +48,12 @@
   ]
  },
  "theme": "a neighbour texts 'stop waving at me from the attic' - you have no attic",
- "next_part": 2,
+ "next_part": 3,
  "recaps": [
-  "Part 1: You wake up at 3:14 AM to a threatening text message about waving from your nonexistent attic window."
+  "Part 1: You wake up at 3:14 AM to a threatening text message about waving from your nonexistent attic window.",
+  "Part 2: You replied to the unknown sender, only to realize they could see the exact blue pajamas you were wearing."
  ],
- "choice": "Reply asking who this is",
+ "choice": "Hide underneath the heavy blankets",
  "started": "2026-12-08",
- "clock_add": 599
+ "clock_add": 1191
 }
