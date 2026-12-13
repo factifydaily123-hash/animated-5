@@ -1,61 +1,58 @@
 {
  "bible": {
-  "title": "The Attic Above You",
-  "premise": "You receive frantic text messages from your neighbor complaining that you keep waving at them from your attic window. The terrifying problem is that your single-story house does not have an attic.",
-  "hud_label": "UNKNOWN NUMBER",
-  "clock_start": "3:14 AM",
-  "threat": "A mimic entity living in the impossible space above your ceiling that is learning how to wear your face.",
-  "ending": "You realize the text messages were sent from your own phone number, which is currently resting on the floor upstairs.",
+  "title": "The Voicemail From Tomorrow",
+  "premise": "You receive an urgent voicemail transcript sent from your own phone number, timestamped for tomorrow afternoon. The caller knows your exact movements and insists you must not pick up the phone when it rings again.",
+  "hud_label": "VOICEMAIL TRANSCRIPT",
+  "clock_start": "11:45 PM",
+  "threat": "A temporal duplicate of yourself trying to prevent a fatal accident by taking your place.",
+  "ending": "You answer the final call, realizing the voice on the other end isn't warning you, but begging you to let it in.",
   "parts": [
    {
-    "beat": "Your phone lights up in the dark with a text from an unknown number demanding you stop waving from the window.",
-    "cliff": "A second text arrives with a photo of your dark attic window showing a pale face looking down.",
-    "option_a": "Reply asking who this is",
-    "option_b": "Block the weird number immediately",
-    "canon": "A"
-   },
-   {
-    "beat": "You reply to the stranger, but they instantly text back describing the exact pajamas you are wearing right now.",
-    "cliff": "A heavy thud echoes directly above your bedroom ceiling, followed by the sound of bare footsteps.",
-    "option_a": "Turn on the bedroom light",
-    "option_b": "Hide underneath the heavy blankets",
+    "beat": "You find a new voicemail notification on your phone with a timestamp from 14 hours in the future.",
+    "cliff": "The audio plays your own voice screaming for help before static cuts in.",
+    "option_a": "Delete the file",
+    "option_b": "Play it again",
     "canon": "B"
    },
    {
-    "beat": "Hiding under the covers, you watch your phone screen receive a video feed of your own sleeping form from above.",
-    "cliff": "The text message thread updates with a new rule: look up at the ceiling or die.",
-    "option_a": "Stare up at the ceiling",
-    "option_b": "Run blindly for the front door",
+    "beat": "Listening closer, you hear your own heavy breathing and a clock ticking in the background of the audio.",
+    "cliff": "Your actual bedroom clock starts ticking in the exact same rhythm.",
+    "option_a": "Hide in the closet",
+    "option_b": "Check the hallway",
     "canon": "A"
    },
    {
-    "beat": "You look up and see a pale hand pressing down through the plaster, waving gently at you with your own fingers.",
-    "cliff": "The screen turns black and displays your exact final words before the entity took your place.",
-    "option_a": "Accept your new reflection",
-    "option_b": "Fight to pull yourself back",
+    "beat": "Hiding in the dark, your phone buzzes with a text from your own number saying you are looking in the wrong room.",
+    "cliff": "Someone with your exact voice starts pounding on the closet door from the outside.",
+    "option_a": "Open the door",
+    "option_b": "Stay silent",
+    "canon": "B"
+   },
+   {
+    "beat": "The pounding stops and your phone lights up with an incoming call from yourself.",
+    "cliff": "You press accept and hear yourself whispering right behind your ear.",
+    "option_a": "Turn around slowly",
+    "option_b": "Drop the phone",
     "canon": "A"
    }
   ],
-  "hero_detail": "blue pajama top with three missing buttons",
+  "hero_detail": "a small scar above your left eyebrow",
   "tags": [
-   "horror",
-   "thriller",
-   "texting",
-   "mimic",
+   "voicemail",
+   "temporal",
+   "phone",
+   "duplicate",
    "suspense",
-   "paranormal",
-   "nightmare"
+   "horror",
+   "night"
   ]
  },
- "theme": "a neighbour texts 'stop waving at me from the attic' - you have no attic",
- "next_part": 5,
+ "theme": "a voicemail transcript arrives from you, dated tomorrow",
+ "next_part": 2,
  "recaps": [
-  "Part 1: You wake up at 3:14 AM to a threatening text message about waving from your nonexistent attic window.",
-  "Part 2: You replied to the unknown sender, only to realize they could see the exact blue pajamas you were wearing.",
-  "Part 3: You hid under the heavy blankets and watched your phone receive a live video feed of yourself from above.",
-  "Part 4: You look up at your ceiling and see a pale hand pressing down through the plaster, waving at you."
+  "Part 1: You find a mysterious voicemail timestamped fourteen hours in the future on your phone."
  ],
- "choice": "Accept your new reflection",
- "started": "2026-12-08",
- "clock_add": 2346
+ "choice": "Play it again",
+ "started": "2026-12-13",
+ "clock_add": 588
 }
