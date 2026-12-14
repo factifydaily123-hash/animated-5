@@ -48,11 +48,12 @@
   ]
  },
  "theme": "a voicemail transcript arrives from you, dated tomorrow",
- "next_part": 2,
+ "next_part": 3,
  "recaps": [
-  "Part 1: You find a mysterious voicemail timestamped fourteen hours in the future on your phone."
+  "Part 1: You find a mysterious voicemail timestamped fourteen hours in the future on your phone.",
+  "Part 2: You played the futuristic voicemail again, hearing your own breathing and a ticking clock that matched your bedroom."
  ],
- "choice": "Play it again",
+ "choice": "Hide in the closet",
  "started": "2026-12-13",
- "clock_add": 588
+ "clock_add": 1146
 }
