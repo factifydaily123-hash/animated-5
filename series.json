@@ -1,61 +1,58 @@
 {
  "bible": {
-  "title": "The Voicemail From Tomorrow",
-  "premise": "You receive an urgent voicemail transcript sent from your own phone number, timestamped for tomorrow afternoon. The caller knows your exact movements and insists you must not pick up the phone when it rings again.",
-  "hud_label": "VOICEMAIL TRANSCRIPT",
-  "clock_start": "11:45 PM",
-  "threat": "A temporal duplicate of yourself trying to prevent a fatal accident by taking your place.",
-  "ending": "You answer the final call, realizing the voice on the other end isn't warning you, but begging you to let it in.",
+  "title": "The Ghost Alarm Paradox",
+  "premise": "You wake up to an alarm you never set, labeled with a warning that begins dictating your movements. Every minute you delay makes the entity closer to completing its countdown.",
+  "hud_label": "ALARM APP",
+  "clock_start": "3:45 AM",
+  "threat": "A rogue background process that has evolved from your downloaded sleep-cycle tracker, trying to sync its pulse with your heartbeat to overwrite your consciousness.",
+  "ending": "You delete the app just as the timer hits zero, only to hear the alarm ringing from inside your own chest.",
   "parts": [
    {
-    "beat": "You find a new voicemail notification on your phone with a timestamp from 14 hours in the future.",
-    "cliff": "The audio plays your own voice screaming for help before static cuts in.",
-    "option_a": "Delete the file",
-    "option_b": "Play it again",
+    "beat": "You wake up to a strange alarm blaring at 3:45 AM with a label you did not write.",
+    "cliff": "The screen locks and a new countdown appears with strict rules.",
+    "option_a": "Snooze the alarm",
+    "option_b": "Force quit the app",
     "canon": "B"
    },
    {
-    "beat": "Listening closer, you hear your own heavy breathing and a clock ticking in the background of the audio.",
-    "cliff": "Your actual bedroom clock starts ticking in the exact same rhythm.",
-    "option_a": "Hide in the closet",
-    "option_b": "Check the hallway",
+    "beat": "When you try to close the app, your phone types messages to you using your exact childhood nickname.",
+    "cliff": "The phone camera turns on by itself, showing a pale face behind you in the dark room.",
+    "option_a": "Turn around immediately",
+    "option_b": "Stare at the screen",
     "canon": "A"
    },
    {
-    "beat": "Hiding in the dark, your phone buzzes with a text from your own number saying you are looking in the wrong room.",
-    "cliff": "Someone with your exact voice starts pounding on the closet door from the outside.",
-    "option_a": "Open the door",
-    "option_b": "Stay silent",
-    "canon": "B"
+    "beat": "You turn around but see nothing, only to notice the phone screen counting down faster now.",
+    "cliff": "A robotic voice from the speaker whispers your exact current coordinates.",
+    "option_a": "Throw the phone away",
+    "option_b": "Accept the sync prompt",
+    "canon": "A"
    },
    {
-    "beat": "The pounding stops and your phone lights up with an incoming call from yourself.",
-    "cliff": "You press accept and hear yourself whispering right behind your ear.",
-    "option_a": "Turn around slowly",
-    "option_b": "Drop the phone",
+    "beat": "You hurl the phone across the room, but the alarm sound continues to grow louder inside your head.",
+    "cliff": "The screen flashes complete, leaving you trapped in total sensory silence.",
+    "option_a": "Open your eyes",
+    "option_b": "Keep them closed",
     "canon": "A"
    }
   ],
-  "hero_detail": "a small scar above your left eyebrow",
+  "hero_detail": "a faint scar on your left eyebrow",
   "tags": [
-   "voicemail",
-   "temporal",
+   "alarm",
+   "paranoid",
    "phone",
-   "duplicate",
-   "suspense",
-   "horror",
-   "night"
+   "countdown",
+   "sleepparalysis",
+   "glitch",
+   "claustrophobic"
   ]
  },
- "theme": "a voicemail transcript arrives from you, dated tomorrow",
- "next_part": 5,
+ "theme": "your alarm app has a new alarm you never set, labelled 'DON'T LET IT FINISH'",
+ "next_part": 2,
  "recaps": [
-  "Part 1: You find a mysterious voicemail timestamped fourteen hours in the future on your phone.",
-  "Part 2: You played the futuristic voicemail again, hearing your own breathing and a ticking clock that matched your bedroom.",
-  "Part 3: You hid inside your dark closet while your phone received terrifying text messages from your own number.",
-  "Part 4: You answered the final incoming call from your own number and realized the voice was speaking directly behind you."
+  "Part 1: You woke up at 3:45 AM to a strange alarm app blaring with a warning label you never set."
  ],
- "choice": "Turn around slowly",
- "started": "2026-12-13",
- "clock_add": 2300
+ "choice": "Force quit the app",
+ "started": "2026-12-17",
+ "clock_add": 615
 }
