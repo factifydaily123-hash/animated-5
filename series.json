@@ -48,12 +48,13 @@
   ]
  },
  "theme": "your alarm app has a new alarm you never set, labelled 'DON'T LET IT FINISH'",
- "next_part": 3,
+ "next_part": 4,
  "recaps": [
   "Part 1: You woke up at 3:45 AM to a strange alarm app blaring with a warning label you never set.",
-  "Part 2: When you tried to force quit the mysterious alarm, it addressed you by your childhood nickname and activated the front camera."
+  "Part 2: When you tried to force quit the mysterious alarm, it addressed you by your childhood nickname and activated the front camera.",
+  "Part 3: You turned around to find an empty room, but your phone screen began counting down much faster."
  ],
- "choice": "Turn around immediately",
+ "choice": "Throw the phone away",
  "started": "2026-12-17",
- "clock_add": 1214
+ "clock_add": 1815
 }
