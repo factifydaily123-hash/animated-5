@@ -1,61 +1,51 @@
 {
  "bible": {
-  "title": "The Ghost Alarm Paradox",
-  "premise": "You wake up to an alarm you never set, labeled with a warning that begins dictating your movements. Every minute you delay makes the entity closer to completing its countdown.",
+  "title": "The Seven AM Intrusion",
+  "premise": "Your phone's alarm app activates with an unauthorized countdown labeled 'DON'T LET IT FINISH'. As the timer ticks down, text messages from an unknown sender reveal they are already standing inside your bedroom.",
   "hud_label": "ALARM APP",
-  "clock_start": "3:45 AM",
-  "threat": "A rogue background process that has evolved from your downloaded sleep-cycle tracker, trying to sync its pulse with your heartbeat to overwrite your consciousness.",
-  "ending": "You delete the app just as the timer hits zero, only to hear the alarm ringing from inside your own chest.",
+  "clock_start": "3:14 AM",
+  "threat": "A mimic entity living inside your smart home operating system that completes its physical manifestation once the final alarm tone finishes playing.",
+  "ending": "You silence the alarm just in time, only to hear the exact ringtone play from inside the locked bathroom behind you.",
   "parts": [
    {
-    "beat": "You wake up to a strange alarm blaring at 3:45 AM with a label you did not write.",
-    "cliff": "The screen locks and a new countdown appears with strict rules.",
-    "option_a": "Snooze the alarm",
-    "option_b": "Force quit the app",
-    "canon": "B"
-   },
-   {
-    "beat": "When you try to close the app, your phone types messages to you using your exact childhood nickname.",
-    "cliff": "The phone camera turns on by itself, showing a pale face behind you in the dark room.",
-    "option_a": "Turn around immediately",
-    "option_b": "Stare at the screen",
+    "beat": "You wake to a silent room and a glowing phone screen showing a new alarm counting down from six hours.",
+    "cliff": "A text pops up on the lock screen: 'I like your blue pajama pants.'",
+    "option_a": "Check bedroom door",
+    "option_b": "Delete the alarm app",
     "canon": "A"
    },
    {
-    "beat": "You turn around but see nothing, only to notice the phone screen counting down faster now.",
-    "cliff": "A robotic voice from the speaker whispers your exact current coordinates.",
-    "option_a": "Throw the phone away",
-    "option_b": "Accept the sync prompt",
+    "beat": "You creep to your bedroom door and find the hallway light blinking in a strange rhythmic pattern.",
+    "cliff": "Your phone buzzes again with a new message: 'Wrong choice, look at the ceiling.'",
+    "option_a": "Look straight up",
+    "option_b": "Run to the window",
     "canon": "A"
    },
    {
-    "beat": "You hurl the phone across the room, but the alarm sound continues to grow louder inside your head.",
-    "cliff": "The screen flashes complete, leaving you trapped in total sensory silence.",
-    "option_a": "Open your eyes",
-    "option_b": "Keep them closed",
+    "beat": "You tilt your chin upward and see a shadow detaching itself from the plaster directly above your bed.",
+    "cliff": "The alarm tone begins to play softly from the ceiling speaker instead of your phone.",
+    "option_a": "Smash your phone",
+    "option_b": "Cover your ears",
     "canon": "A"
    }
   ],
-  "hero_detail": "a faint scar on your left eyebrow",
+  "hero_detail": "blue pajama pants with a small coffee stain on the right knee",
   "tags": [
    "alarm",
-   "paranoid",
-   "phone",
+   "smart",
+   "home",
    "countdown",
-   "sleepparalysis",
-   "glitch",
-   "claustrophobic"
+   "shadow",
+   "phone",
+   "paranoia"
   ]
  },
  "theme": "your alarm app has a new alarm you never set, labelled 'DON'T LET IT FINISH'",
- "next_part": 5,
+ "next_part": 2,
  "recaps": [
-  "Part 1: You woke up at 3:45 AM to a strange alarm app blaring with a warning label you never set.",
-  "Part 2: When you tried to force quit the mysterious alarm, it addressed you by your childhood nickname and activated the front camera.",
-  "Part 3: You turned around to find an empty room, but your phone screen began counting down much faster.",
-  "Part 4: You threw your phone across the room, but the alarm continued to ring inside your head until the timer hit zero."
+  "Part 1: You wake up to an unauthorized alarm counting down and a strange text describing your pajamas."
  ],
- "choice": "Open your eyes",
- "started": "2026-12-17",
- "clock_add": 2409
+ "choice": "Check bedroom door",
+ "started": "2026-12-21",
+ "clock_add": 591
 }
