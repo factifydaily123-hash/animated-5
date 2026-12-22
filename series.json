@@ -41,11 +41,12 @@
   ]
  },
  "theme": "your alarm app has a new alarm you never set, labelled 'DON'T LET IT FINISH'",
- "next_part": 2,
+ "next_part": 3,
  "recaps": [
-  "Part 1: You wake up to an unauthorized alarm counting down and a strange text describing your pajamas."
+  "Part 1: You wake up to an unauthorized alarm counting down and a strange text describing your pajamas.",
+  "Part 2: You crept to your door, found the hallway light blinking, and discovered a ceiling entity."
  ],
- "choice": "Check bedroom door",
+ "choice": "Look straight up",
  "started": "2026-12-21",
- "clock_add": 591
+ "clock_add": 1200
 }
