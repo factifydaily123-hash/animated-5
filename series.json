@@ -1,53 +1,51 @@
 {
  "bible": {
-  "title": "The Seven AM Intrusion",
-  "premise": "Your phone's alarm app activates with an unauthorized countdown labeled 'DON'T LET IT FINISH'. As the timer ticks down, text messages from an unknown sender reveal they are already standing inside your bedroom.",
-  "hud_label": "ALARM APP",
-  "clock_start": "3:14 AM",
-  "threat": "A mimic entity living inside your smart home operating system that completes its physical manifestation once the final alarm tone finishes playing.",
-  "ending": "You silence the alarm just in time, only to hear the exact ringtone play from inside the locked bathroom behind you.",
+  "title": "The Dead Line Call",
+  "premise": "Your phone buzzes at 3:07 AM with a missed call from your mother, even though her phone rests silent on the nightstand beside you. The unknown entity texting you knows every breath you take and enforces a deadly set of rules.",
+  "hud_label": "UNKNOWN CALLER",
+  "clock_start": "3:07 AM",
+  "threat": "A mimic entity that has replaced your mother and requires you to break a rule so it can enter your room.",
+  "ending": "You realize too late that the person texting you instructions was not the monster, but your real mother locked outside.",
   "parts": [
    {
-    "beat": "You wake to a silent room and a glowing phone screen showing a new alarm counting down from six hours.",
-    "cliff": "A text pops up on the lock screen: 'I like your blue pajama pants.'",
-    "option_a": "Check bedroom door",
-    "option_b": "Delete the alarm app",
+    "beat": "You wake up to a missed call from Mom on your screen, but her phone is right next to you on the table. A text arrives telling you not to unlock the screen.",
+    "cliff": "The text reads: She is standing by your window now. Do not look.",
+    "option_a": "Check the window",
+    "option_b": "Keep eyes on phone",
+    "canon": "B"
+   },
+   {
+    "beat": "You stare at the glowing screen while tapping sounds come from the glass. The sender demands you reply with your childhood nickname to prove you are alone.",
+    "cliff": "Your own phone battery drops to one percent instantly.",
+    "option_a": "Type the nickname",
+    "option_b": "Throw the phone away",
     "canon": "A"
    },
    {
-    "beat": "You creep to your bedroom door and find the hallway light blinking in a strange rhythmic pattern.",
-    "cliff": "Your phone buzzes again with a new message: 'Wrong choice, look at the ceiling.'",
-    "option_a": "Look straight up",
-    "option_b": "Run to the window",
-    "canon": "A"
-   },
-   {
-    "beat": "You tilt your chin upward and see a shadow detaching itself from the plaster directly above your bed.",
-    "cliff": "The alarm tone begins to play softly from the ceiling speaker instead of your phone.",
-    "option_a": "Smash your phone",
-    "option_b": "Cover your ears",
+    "beat": "The screen goes pitch black as the doorknob begins to turn slowly. A final message flashes telling you that opening the door is the only way to save Mom.",
+    "cliff": "The door clicks open and the light under it vanishes completely.",
+    "option_a": "Open the door",
+    "option_b": "Hide under the bed",
     "canon": "A"
    }
   ],
-  "hero_detail": "blue pajama pants with a small coffee stain on the right knee",
+  "hero_detail": "bare left foot dangling off the mattress edge",
   "tags": [
-   "alarm",
-   "smart",
-   "home",
-   "countdown",
-   "shadow",
    "phone",
-   "paranoia"
+   "horror",
+   "nightmare",
+   "suspense",
+   "mimic",
+   "midnight",
+   "text"
   ]
  },
- "theme": "your alarm app has a new alarm you never set, labelled 'DON'T LET IT FINISH'",
- "next_part": 4,
+ "theme": "a missed call from Mom at 3:07 AM - but Mom's phone is on the table beside you",
+ "next_part": 2,
  "recaps": [
-  "Part 1: You wake up to an unauthorized alarm counting down and a strange text describing your pajamas.",
-  "Part 2: You crept to your door, found the hallway light blinking, and discovered a ceiling entity.",
-  "Part 3: You looked up at the ceiling and watched a shadowy figure detach itself while the alarm tone started playing above."
+  "Part 1: You woke up at 3:07 AM to a missed call from Mom, followed by a mysterious text warning you not to unlock your screen."
  ],
- "choice": "Smash your phone",
- "started": "2026-12-21",
- "clock_add": 1784
+ "choice": "Keep eyes on phone",
+ "started": "2026-12-24",
+ "clock_add": 629
 }
