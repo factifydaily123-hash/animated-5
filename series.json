@@ -41,12 +41,13 @@
   ]
  },
  "theme": "a missed call from Mom at 3:07 AM - but Mom's phone is on the table beside you",
- "next_part": 3,
+ "next_part": 4,
  "recaps": [
   "Part 1: You woke up at 3:07 AM to a missed call from Mom, followed by a mysterious text warning you not to unlock your screen.",
-  "Part 2: You stared at the glowing phone screen while tapping sounds hit the glass and your battery hit one percent."
+  "Part 2: You stared at the glowing phone screen while tapping sounds hit the glass and your battery hit one percent.",
+  "Part 3: You opened the door believing you would save your mother, only to realize the horrible truth too late."
  ],
- "choice": "Type the nickname",
+ "choice": "Open the door",
  "started": "2026-12-24",
- "clock_add": 1220
+ "clock_add": 1795
 }
