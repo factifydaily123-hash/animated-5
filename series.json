@@ -1,53 +1,58 @@
 {
  "bible": {
-  "title": "The Dead Line Call",
-  "premise": "Your phone buzzes at 3:07 AM with a missed call from your mother, even though her phone rests silent on the nightstand beside you. The unknown entity texting you knows every breath you take and enforces a deadly set of rules.",
-  "hud_label": "UNKNOWN CALLER",
-  "clock_start": "3:07 AM",
-  "threat": "A mimic entity that has replaced your mother and requires you to break a rule so it can enter your room.",
-  "ending": "You realize too late that the person texting you instructions was not the monster, but your real mother locked outside.",
+  "title": "The Empty Pillow Beside You",
+  "premise": "You wake up to check your home security app and watch live footage of yourself sleeping soundly in bed. An unknown sender messages you with strict survival rules while someone paces just outside your bedroom door.",
+  "hud_label": "NURSE-CAM APP",
+  "clock_start": "3:42 AM",
+  "threat": "A mimic entity that has replaced your physical body and needs you to look away from the camera so it can take your face.",
+  "ending": "You throw your phone at the mirror, shattering the glass just as the entity in the live feed turns directly to face the lens.",
   "parts": [
    {
-    "beat": "You wake up to a missed call from Mom on your screen, but her phone is right next to you on the table. A text arrives telling you not to unlock the screen.",
-    "cliff": "The text reads: She is standing by your window now. Do not look.",
-    "option_a": "Check the window",
-    "option_b": "Keep eyes on phone",
+    "beat": "You open the baby monitor app on your phone and watch yourself sleeping heavily in your own bed.",
+    "cliff": "A text pops up from an unknown sender telling you not to blink.",
+    "option_a": "Stare at the screen",
+    "option_b": "Close the app now",
+    "canon": "A"
+   },
+   {
+    "beat": "The figure in the video sits bolt upright in your bed, staring directly into the camera lens.",
+    "cliff": "Your phone screen flickers and displays a close-up photo of your left palm with a fresh scar.",
+    "option_a": "Reply to the number",
+    "option_b": "Check your actual hand",
     "canon": "B"
    },
    {
-    "beat": "You stare at the glowing screen while tapping sounds come from the glass. The sender demands you reply with your childhood nickname to prove you are alone.",
-    "cliff": "Your own phone battery drops to one percent instantly.",
-    "option_a": "Type the nickname",
-    "option_b": "Throw the phone away",
+    "beat": "You look down at your hand and see the scar is bleeding, matching the exact injury on the screen.",
+    "cliff": "Footsteps creak heavily right outside your locked bedroom door.",
+    "option_a": "Hide under the blankets",
+    "option_b": "Unlock the door slowly",
     "canon": "A"
    },
    {
-    "beat": "The screen goes pitch black as the doorknob begins to turn slowly. A final message flashes telling you that opening the door is the only way to save Mom.",
-    "cliff": "The door clicks open and the light under it vanishes completely.",
-    "option_a": "Open the door",
-    "option_b": "Hide under the bed",
+    "beat": "The app sends one final message warning you that the sleeping body in the video is waiting for you to lie down again.",
+    "cliff": "The bedroom door slowly begins to turn its brass handle from the outside.",
+    "option_a": "Shatter the phone screen",
+    "option_b": "Open the door",
     "canon": "A"
    }
   ],
-  "hero_detail": "bare left foot dangling off the mattress edge",
+  "hero_detail": "small jagged scar across the palm of your right hand",
   "tags": [
-   "phone",
    "horror",
-   "nightmare",
    "suspense",
+   "thriller",
+   "phone",
+   "camera",
    "mimic",
-   "midnight",
-   "text"
+   "nightmare"
   ]
  },
- "theme": "a missed call from Mom at 3:07 AM - but Mom's phone is on the table beside you",
- "next_part": 4,
+ "theme": "your baby-monitor style camera app shows your bed with someone sleeping in it",
+ "next_part": 2,
  "recaps": [
-  "Part 1: You woke up at 3:07 AM to a missed call from Mom, followed by a mysterious text warning you not to unlock your screen.",
-  "Part 2: You stared at the glowing phone screen while tapping sounds hit the glass and your battery hit one percent.",
-  "Part 3: You opened the door believing you would save your mother, only to realize the horrible truth too late."
+  "Part 1: You woke up at 3:42 AM, opened the nurse-cam app, and watched yourself sleeping soundly until an unknown sender warned you not to blink."
  ],
- "choice": "Open the door",
- "started": "2026-12-24",
- "clock_add": 1795
+ "choice": "Stare at the screen",
+ "started": "2026-12-27",
+ "clock_add": 597
 }
