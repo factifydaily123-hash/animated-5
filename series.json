@@ -48,12 +48,13 @@
   ]
  },
  "theme": "your baby-monitor style camera app shows your bed with someone sleeping in it",
- "next_part": 3,
+ "next_part": 4,
  "recaps": [
   "Part 1: You woke up at 3:42 AM, opened the nurse-cam app, and watched yourself sleeping soundly until an unknown sender warned you not to blink.",
-  "Part 2: You watched your sleeping body sit upright on the nurse-cam app, and your phone flashed a photo of your own scarred palm."
+  "Part 2: You watched your sleeping body sit upright on the nurse-cam app, and your phone flashed a photo of your own scarred palm.",
+  "Part 3: You looked down at your hand and saw a bleeding scar matching the screen."
  ],
- "choice": "Check your actual hand",
+ "choice": "Hide under the blankets",
  "started": "2026-12-27",
- "clock_add": 1175
+ "clock_add": 1736
 }
