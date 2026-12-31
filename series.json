@@ -1,61 +1,58 @@
 {
  "bible": {
-  "title": "The Empty Pillow Beside You",
-  "premise": "You wake up to check your home security app and watch live footage of yourself sleeping soundly in bed. An unknown sender messages you with strict survival rules while someone paces just outside your bedroom door.",
-  "hud_label": "NURSE-CAM APP",
-  "clock_start": "3:42 AM",
-  "threat": "A mimic entity that has replaced your physical body and needs you to look away from the camera so it can take your face.",
-  "ending": "You throw your phone at the mirror, shattering the glass just as the entity in the live feed turns directly to face the lens.",
+  "title": "The Neighbor On Floor Four",
+  "premise": "You receive frantic texts from the tenant directly above you about your strange nighttime habits. The problem is that your apartment building only has three floors.",
+  "hud_label": "APT 3B",
+  "clock_start": "2:47 AM",
+  "threat": "A mimic living in the nonexistent structural void above your ceiling that copies your movements.",
+  "ending": "You realize the ceiling text was a warning from the previous tenant who is now trapped inside your walls.",
   "parts": [
    {
-    "beat": "You open the baby monitor app on your phone and watch yourself sleeping heavily in your own bed.",
-    "cliff": "A text pops up from an unknown sender telling you not to blink.",
-    "option_a": "Stare at the screen",
-    "option_b": "Close the app now",
+    "beat": "Your phone buzzes with a text from an unknown local number complaining about you pacing with a hammer.",
+    "cliff": "You are sitting completely still in bed and holding no hammer.",
+    "option_a": "Reply that you are in bed",
+    "option_b": "Block the weird number",
     "canon": "A"
    },
    {
-    "beat": "The figure in the video sits bolt upright in your bed, staring directly into the camera lens.",
-    "cliff": "Your phone screen flickers and displays a close-up photo of your left palm with a fresh scar.",
-    "option_a": "Reply to the number",
-    "option_b": "Check your actual hand",
-    "canon": "B"
-   },
-   {
-    "beat": "You look down at your hand and see the scar is bleeding, matching the exact injury on the screen.",
-    "cliff": "Footsteps creak heavily right outside your locked bedroom door.",
-    "option_a": "Hide under the blankets",
-    "option_b": "Unlock the door slowly",
+    "beat": "The sender replies with exact details of your childhood bedroom, proving they are watching you right now.",
+    "cliff": "A heavy thud echoes directly from the sealed ceiling hatch above your kitchen.",
+    "option_a": "Inspect the kitchen ceiling",
+    "option_b": "Hide under the heavy blankets",
     "canon": "A"
    },
    {
-    "beat": "The app sends one final message warning you that the sleeping body in the video is waiting for you to lie down again.",
-    "cliff": "The bedroom door slowly begins to turn its brass handle from the outside.",
-    "option_a": "Shatter the phone screen",
-    "option_b": "Open the door",
+    "beat": "You look up at the ceiling hatch and notice dark oily handprints dripping onto your floor tiles.",
+    "cliff": "The phone screen lights up with a text reading: Do not look up.",
+    "option_a": "Look away immediately",
+    "option_b": "Stare right into the dark",
+    "canon": "A"
+   },
+   {
+    "beat": "You lower your gaze just as something wet and heavy dangles down from the open hatch above.",
+    "cliff": "Your phone buzzes in your hand with a final message from yourself.",
+    "option_a": "Open the final message",
+    "option_b": "Throw the phone away",
     "canon": "A"
    }
   ],
-  "hero_detail": "small jagged scar across the palm of your right hand",
+  "hero_detail": "bare feet with a plaster on the left heel",
   "tags": [
    "horror",
    "suspense",
-   "thriller",
-   "phone",
-   "camera",
+   "texting",
+   "apartment",
    "mimic",
-   "nightmare"
+   "thriller",
+   "shorts"
   ]
  },
- "theme": "your baby-monitor style camera app shows your bed with someone sleeping in it",
- "next_part": 5,
+ "theme": "a neighbour texts 'stop waving at me from the attic' - you have no attic",
+ "next_part": 2,
  "recaps": [
-  "Part 1: You woke up at 3:42 AM, opened the nurse-cam app, and watched yourself sleeping soundly until an unknown sender warned you not to blink.",
-  "Part 2: You watched your sleeping body sit upright on the nurse-cam app, and your phone flashed a photo of your own scarred palm.",
-  "Part 3: You looked down at your hand and saw a bleeding scar matching the screen.",
-  "Part 4: You smashed your phone screen against the mirror to stop the entity from taking your face."
+  "Part 1: You wake up at 2:47 AM to a frantic text from an unknown number complaining about your heavy pacing."
  ],
- "choice": "Shatter the phone screen",
- "started": "2026-12-27",
- "clock_add": 2326
+ "choice": "Reply that you are in bed",
+ "started": "2026-12-31",
+ "clock_add": 604
 }
