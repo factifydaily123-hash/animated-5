@@ -48,11 +48,12 @@
   ]
  },
  "theme": "a neighbour texts 'stop waving at me from the attic' - you have no attic",
- "next_part": 2,
+ "next_part": 3,
  "recaps": [
-  "Part 1: You wake up at 2:47 AM to a frantic text from an unknown number complaining about your heavy pacing."
+  "Part 1: You wake up at 2:47 AM to a frantic text from an unknown number complaining about your heavy pacing.",
+  "Part 2: You replied that you were in bed, but the mysterious sender proved they were watching you by describing your childhood bedroom."
  ],
- "choice": "Reply that you are in bed",
+ "choice": "Inspect the kitchen ceiling",
  "started": "2026-12-31",
- "clock_add": 604
+ "clock_add": 1181
 }
